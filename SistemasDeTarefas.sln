@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemasDeTarefas", "SistemasDeTarefas.csproj", "{DC20C68C-25E2-4507-9154-39D75D507003}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC20C68C-25E2-4507-9154-39D75D507003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC20C68C-25E2-4507-9154-39D75D507003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC20C68C-25E2-4507-9154-39D75D507003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC20C68C-25E2-4507-9154-39D75D507003}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E4A9A71-40DA-4A69-8E0C-1CA1B77A4C8F}
+	EndGlobalSection
+EndGlobal
